@@ -1,0 +1,7 @@
+mountpoints:
+  /:
+    url: https://content.da.live/suraj-jaiswal-perficient/barco-aco-testing
+    type: markup
+
+folders:
+  /products/: /products/default
